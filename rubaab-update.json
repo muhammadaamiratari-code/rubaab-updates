@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.2.4",
-  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v0.2.4/Rubaab-debug.apk",
-  "sha256": "a29e58438308db43c681d7ca285b5b48dd39c48c0d2d33ab83bd9bac64daf1c4",
-  "changelog": "Chat can act on the phone"
+  "versionCode": 10,
+  "versionName": "0.2.5",
+  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v0.2.5/Rubaab-debug.apk",
+  "sha256": "1602cfc248b37c769af80a1539c13310c7a1360e4ff758453cf89f128d0f7e2f",
+  "changelog": "Phone control v2: screen engine, notifications, action record"
 }

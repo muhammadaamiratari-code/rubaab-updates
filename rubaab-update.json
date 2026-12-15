@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.2.2",
-  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v0.2.2/Rubaab-debug.apk",
-  "sha256": "e679d3229399136028582d052a820c072140783604ef3cfa89afba53feb169c0",
+  "versionCode": 8,
+  "versionName": "0.2.3",
+  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v0.2.3/Rubaab-debug.apk",
+  "sha256": "b2e8cb6a5c3170537804d4385002666414cf1b9972091bd308822acf2c2d5ee8",
   "changelog": "Fast in-app updates"
 }

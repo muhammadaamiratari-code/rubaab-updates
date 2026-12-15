@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.2.1",
-  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v0.2.1/Rubaab-debug.apk",
-  "sha256": "da381e4f7a78fcba0bd2f30772ecee96da005c4ebcd9a452f0c6b51a9becb4c6",
-  "changelog": "Foundation fix: lighter and safer, stronger live voice (model fallback and resume), crash reports, spoken yes before deleting, encrypted API key. App Lock can lock Rubaab and locks again when the screen turns off."
+  "versionCode": 7,
+  "versionName": "0.2.2",
+  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v0.2.2/Rubaab-debug.apk",
+  "sha256": "e679d3229399136028582d052a820c072140783604ef3cfa89afba53feb169c0",
+  "changelog": "Fast in-app updates"
 }

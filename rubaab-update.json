@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.1.0",
-  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.1.0/Rubaab-debug.apk",
-  "sha256": "eb5b25adf14e34843488b1449579ba0b897ef229a487e479cf4a9a772c06d661",
-  "changelog": "Version 2: welcome voice, Quran continuous play, Study library, 3D fixes"
+  "versionCode": 12,
+  "versionName": "2.1.1",
+  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.1.1/Rubaab-debug.apk",
+  "sha256": "d4c739c57be830e45c99b17a2b7cf33e131c18f22e9bcae4b1dd8a2d205fcd39",
+  "changelog": "Key link, key safekeeping, Listening panel fix, Quran button fix"
 }

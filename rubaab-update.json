@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.2.5",
-  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v0.2.5/Rubaab-debug.apk",
-  "sha256": "1602cfc248b37c769af80a1539c13310c7a1360e4ff758453cf89f128d0f7e2f",
-  "changelog": "Phone control v2: screen engine, notifications, action record"
+  "versionCode": 11,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.1.0/Rubaab-debug.apk",
+  "sha256": "eb5b25adf14e34843488b1449579ba0b897ef229a487e479cf4a9a772c06d661",
+  "changelog": "Version 2: welcome voice, Quran continuous play, Study library, 3D fixes"
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1.1",
-  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.1.1/Rubaab-debug.apk",
-  "sha256": "d4c739c57be830e45c99b17a2b7cf33e131c18f22e9bcae4b1dd8a2d205fcd39",
-  "changelog": "Key link, key safekeeping, Listening panel fix, Quran button fix"
+  "versionCode": 16,
+  "versionName": "2.1.2",
+  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.1.2/Rubaab-debug.apk",
+  "sha256": "368c8b9eae9cc4e1fa88fb5bc8a9ad5ffafe5ea9ae0a8ef5dd796b7fee80e3bf",
+  "changelog": "Money crash fix, chat typing fix, Kamai path and Studio groups"
 }

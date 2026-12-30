@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.1.6",
-  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.1.6/Rubaab.apk",
-  "sha256": "5114d68d17a115e94bd580e64d790b860be5032c53a3f38bb9f07d71cd6daceb",
-  "changelog": "Clean APK name: Rubaab.apk (not debug) - final"
+  "versionCode": 21,
+  "versionName": "2.1.7",
+  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.1.7/Rubaab.apk",
+  "sha256": "35c53bafbaa3790a4756958932709ef6650360f1a7d2b5dea83589e172257a15",
+  "changelog": "Fix: Notification Access was never showing Rubaab"
 }

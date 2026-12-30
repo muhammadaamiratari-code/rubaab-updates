@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.1.3",
-  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.1.3/Rubaab-debug.apk",
-  "sha256": "9165f08f87133d7f6915faa7cd09a2a36134430dd0c1e640aad247056d51f2e3",
-  "changelog": "Clean release: trial timer, Assalam-o-Alaikum fix, creator identity rules, voice static fix"
+  "versionCode": 18,
+  "versionName": "2.1.4",
+  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.1.4/Rubaab-debug.apk",
+  "sha256": "8ab56b2a2eb309ea72b2a308555a211cd5654c168115e16e30ee06ad84ad0947",
+  "changelog": "Real signed release: clean APK, debug name removed"
 }

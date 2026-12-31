@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.2.0/Rubaab.apk",
-  "sha256": "d55e401babd214e164bf8f047ea4eed6792a0e6e8fc6816563d45c6bd32d88fe",
-  "changelog": "Owner ke liye naye analytics (install stats, trending screens, masail ki report), reinstall par license key khud wapas aana, Arabic zaban ka option"
+  "versionCode": 23,
+  "versionName": "2.2.1",
+  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.2.1/Rubaab.apk",
+  "sha256": "c13dea9c6dfb1173dcf5d9353c4faa4c46c384cfd0b01b5c5215b31513be5928",
+  "changelog": "Speaker ki awaaz ab turant band hoti hai, Rubaab apni pichli baat yaad rakhti hai, bade kaam background mein khud chal kar chat mein report aur notification dete hain, WhatsApp voice note ki tasdeeq ab behtar hoti hai"
 }

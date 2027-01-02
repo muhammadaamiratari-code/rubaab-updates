@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.3.0/Rubaab.apk",
-  "sha256": "9baff13dccefb3ecec056fa095147abe09259956d9e7eadf3c112b69d3b8767f",
-  "changelog": "Naya Learn Deen: 6 kalme, Asma ul Husna, wuzu aur namaz ka tareeqa, Islami din. Duas aur Hadith hawalon ke saath, Quran offline, saaf floating mic, interpreter aur app kholne ke masail theek"
+  "versionCode": 26,
+  "versionName": "2.3.1",
+  "apkUrl": "https://github.com/muhammadaamiratari-code/rubaab-updates/releases/download/v2.3.1/Rubaab.apk",
+  "sha256": "d89caf76c6eca158837b9051723151bc845b9d7a6b4ad87992ec8d91b81f0fee",
+  "changelog": "Accessibility ki warning durust aur band hone se bachne ki rehnumai"
 }
